@@ -205,6 +205,9 @@ img {
   .tile-image {
     filter: invert(1);
   }
+  .footer_image {
+  filter: invert(1);
+  }
 }
 
 .contact-row {
@@ -380,6 +383,12 @@ article {
     min-width: 45vw;
     height: 100%;
     display: block;
+}
+
+.footer_image {
+	margin-bottom: 10px;
+	width: 5%;
+    height: auto;
 }
 
 
