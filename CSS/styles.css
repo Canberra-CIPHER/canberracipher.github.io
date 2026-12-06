@@ -27,7 +27,7 @@ a:active {
     color: light-dark(black, white);
 }
 
-.nav-banner {
+.navBanner {
     width: 100%;
     border-bottom: solid 1px light-dark(black, white);
 }
@@ -46,7 +46,7 @@ a:active {
     gap: 5px;
  }
 
-.horizontal-box-list {
+.horizontalBoxList {
    list-style-type: none;
    padding: 0;
    margin: 0;
@@ -55,7 +55,7 @@ a:active {
    flex-wrap: wrap;
  }
 
-.horizontal-box-list li {
+.horizontalBoxList li {
     display: inline-block;
     background-color: light-dark(white, #212121);
     color: white;
@@ -64,12 +64,12 @@ a:active {
     transition: transform 0.3s ease;
 }
 
-.horizontal-box-list li:hover {
+.horizontalBoxList li:hover {
   background-color: light-dark(#dbdbdb, #545454);
   transform: translateY(-3px);
 }
 
-.horizontal-box-list li:active {
+.horizontalBoxList li:active {
   background-color: #dbdbdb;
   transform: translateY(3px);
 }
@@ -315,7 +315,7 @@ article {
 	padding: 0 100px;
 }
 
-.my_banner {
+.headerBanner {
   position: relative;
 }
 
@@ -328,7 +328,7 @@ article {
   color: white;
 }
 
-#banner_img { 
+#bannerImage {
   width: 100%;
   height: auto;
   opacity: light-dark(0.7, 0.6);
