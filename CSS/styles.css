@@ -105,20 +105,6 @@ a:active {
   border-radius: 4px;
 }
 
-.imagecontainer{
-  width: 350px;
-  height: 450px;
-  padding: 10px;
-  min-width: 350px;
-  min-height: 450px;
-}
-
-.mentorphoto{
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
 .footer {
 	display: flex;
 	overflow: hidden;
@@ -177,7 +163,7 @@ img {
   .tile-image {
     filter: invert(1);
   }
-  .footer_image {
+  .footer-image {
   filter: invert(1);
   }
 }
@@ -208,7 +194,7 @@ img {
  padding-right: 20px;
 }
 
-.my_container {
+.container {
  align-items: center;
  padding-left: 20px;
  padding-right: 20px;
@@ -233,7 +219,7 @@ article {
   border-left: 1px solid white;
 }
 
-.article_img {
+.article-image {
 	border: none;
 	padding: 10px;
 	width: 150px;
@@ -248,7 +234,7 @@ article {
 	display: flex;
 }
 
-.article_important {
+.article-important {
 	-webkit-flex: 1.5;
 	--flex: 1.5;
 	flex: 1.5;
@@ -259,7 +245,7 @@ article {
 	text-align: center;
 }
 
-.article_full {
+.article-full {
 	-webkit-flex: 1;
 	--flex: 1;
 	flex: 1;
@@ -268,7 +254,7 @@ article {
 	background-color: light-dark(#e3e2e1, #171717);
 }
 
-.article_imgS {
+.article-image-s {
 	border: none;
 	padding: 10px;
 	width: 50px;
@@ -287,7 +273,7 @@ article {
 	padding: 0 100px;
 }
 
-.headerBanner {
+.header-banner {
   position: relative;
 }
 
@@ -306,17 +292,16 @@ article {
   opacity: light-dark(0.7, 0.6);
 }
 
-.my_mentor_template {
+.mentor-bio {
 	-webkit-flex: 4;
 	-ms-flex: 4;
 	flex: 4;
 	height: auto;	
 	display: flex;
 	margin: 0 auto;
-
 }
 
-.my_mentorphoto {
+.mentor-photo {
   border: none;
   width: 100%;
   height: 100%;
@@ -324,7 +309,7 @@ article {
 }
 
 
-.my_imagecontainer{
+.image-container{
   -webkit-flex: 0.4;
   -ms-flex: 0.4;
   flex: 0.4;
@@ -336,7 +321,7 @@ article {
   border: none;
 }
 
-.article_form {
+.article-form {
 	border: none;
 	padding: 10px;
 	-webkit-flex: 1.5;
@@ -351,13 +336,13 @@ article {
 	float: left;
 }
 
-.my_form {
+.form {
     min-width: 45vw;
     height: 100%;
     display: block;
 }
 
-.footer_image {
+.footer-image {
 	margin-bottom: 10px;
 	width: 5%;
     height: auto;
